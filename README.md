@@ -54,7 +54,10 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 ```
 
-## **Common IMS Viewer**
+## **Common IMS Viewer**  
+Viewing software for data stored in the common HDF5 format.  
+
+
 
 ## AI DISCLAIMER
 These softwares were created with assistants from chatGPT. 
