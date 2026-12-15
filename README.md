@@ -17,21 +17,76 @@ Features:
 - Continuous conversion  
   	Converts data to HDF5 format without peak picking  
 
+
+More info to come!  
+
+### How to read HDF5 data  
+
+Python  
+``` 
+import h5py  
+import matplotlib.pyplot as plt  
+data = r"path/to/data.h5"  
+with h5py.File(data) as f:  
+    mz = f["centroid/mass_range/mz"][:]  
+    intensities = f[“/centroid/layer/1/intensity”][:]  
+    tic_spectra = f[“/centroid/layer/1/tic_spectra”][:]  
+    tic_image = f["centroid/layer/1/tic_image"][:]  
+    xpixels = f.attrs["xpixels"]  
+    ypixels = f.attrs["ypixels"]   
+``` 
+
+MATLAB    
+``` 
+h5file = 'path/to/data.h5;   
+tic_image = double(h5read(h5file, '/centroid/layer/1/tic_image'));   
+tic_spectra = double(h5read(h5file, '/centroid/layer/1/tic_spectra'));   
+intensity = double(h5read(h5file, '/centroid/layer/1/intensity'));   
+mz = double(h5read(h5file, '/centroid/mass_range/mz'));   
+xpixels = double(h5readatt(h5file, '/', 'xpixels'));   
+ypixels = double(h5readatt(h5file, '/', 'ypixels'));   
+```  
+
+
+## **Common IMS Viewer**  
+Viewing and image analysis software for IMS data stored in the common HDF5 format.  
+
+Features:  
+- Image Analysis
+	PCA, K-means, UMAP, NMF
+- Ion image viewing  
+	Coloured overlays  
+	Image analysis overlay (PCA, K-means, UMAP, NMF)  
+- Region of interest (ROI) selection  
+	Extract peak areas
+	ROI comparison
+- Peak identification
+	Online databases (LIPID MAPS, Pubchem)  
+	Offline databases (LIPID MAPS)  
+	Custom databases (CSV file, see template file (to be uploaded))  
+- Image measurement
+	Distance
+	ROI area
+- Batch processing
+  Peak area extraction  
+  ROI extraction (same pixel locations in multiple images)  
+
+More info to come!  
 ### Supported Python version
 3.14
 
-### How to install 
+## install 
 ### Automated    
 The automated installer uses Windows Powershell to creates a isolated python environment in the same folder as the .bat file and downloads the required python tools to run the converter after confirmation by the user.  
 
-Just double click on *run_v3_converter.bat*  
+Just double click on *run_v3_converter.bat* (Common IMS Converter) or *run_viewer.bat* (Common IMS Viewer).   
 
 **NOTE: Requires Windows Smart App Controller to be disabled in order to work.**
 
 ### Manual  
-Create a local python enviroment by opening a terminal window in the parent folder for the converter.  
+Create a local python enviroment by opening a terminal window in the parent folder for the converter or viewing software (depending on which you want to install) and run these commands:     
 
-Windows:  
+Windows (Powershell):  
 ```
 # Create a virtual environment
 python -m venv .venv
@@ -42,7 +97,7 @@ python -m venv .venv
 # Install dependencies
 python -m pip install -r requirements.txt
 ```
-Linux:  
+Linux (Bash):  
 ```
 # Create a virtual environment
 python3 -m venv .venv
@@ -53,11 +108,6 @@ source .venv/bin/activate
 # Install dependencies
 python -m pip install -r requirements.txt
 ```
-
-## **Common IMS Viewer**  
-Viewing software for data stored in the common HDF5 format.  
-
-
 
 ## AI DISCLAIMER
 These softwares were created with assistants from chatGPT. 
