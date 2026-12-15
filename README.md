@@ -56,7 +56,7 @@ Features:
 	PCA, K-means, UMAP, NMF  
 - Ion image viewing  
 	Coloured overlays  
-	Image analysis overlay (PCA, K-means, UMAP, NMF)  
+	Image analysis result overlay (PCA, K-means, UMAP, NMF)  
 - Region of interest (ROI)   
 	Extract peak areas  
 	ROI 1 - ROI 2 comparison  
@@ -74,6 +74,9 @@ Features:
 More info to come!  
 ## Supported Python version
 3.14  
+
+## How to run  
+Coming soon  
 
 ## How to install  
 ### Automated installation    
