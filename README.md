@@ -84,7 +84,7 @@ Common IMS Converter and Common IMS Viewer are both compiled into an executable 
 
 ## How to install  
 ### Automated installation    
-The automated installer uses Windows Powershell to creates a isolated python environment in the same folder as the .bat file and downloads the required python tools to run the converter after confirmation by the user.  
+The automated installer uses Windows Powershell to creates a isolated python environment in the same folder as the .bat file and downloads the required python tools to run the converter or viewing software after confirmation by the user.  
 
 Just double click on *run_v3_converter.bat* (Common IMS Converter) or *run_viewer.bat* (Common IMS Viewer).   
 
