@@ -75,7 +75,7 @@ More info to come!
 ## Supported Python version
 3.14  
 
-## Supported Operatin Systems:
+## Supported operating systems  
 Windows  
 Linux  
 
