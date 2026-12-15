@@ -52,11 +52,18 @@ ypixels = double(h5readatt(h5file, '/', 'ypixels'));
 Viewing and image analysis software for IMS data stored in the common HDF5 format.  
 
 Features:  
-- Image Analysis  
+- Batch processing  
+  	Peak area extraction  
+	ROI extraction (same pixel locations in multiple images)  
+- Statistical Image analysis  
 	PCA, K-means, UMAP, NMF  
-- Ion image viewing  
+- Ion image viewing
+  	TIC, RMS and reference normalization (also applies to viewed mass spectrum)  
 	Coloured overlays  
-	Image analysis result overlay (PCA, K-means, UMAP, NMF)  
+	Image analysis result overlay (PCA, K-means, UMAP, NMF)
+- Image measurement  
+	Distance  
+	ROI area  
 - Region of interest (ROI)   
 	Extract peak areas  
 	ROI 1 - ROI 2 comparison  
@@ -64,12 +71,8 @@ Features:
 	Online databases (LIPID MAPS, Pubchem)  
 	Offline databases (LIPID MAPS)  
 	Custom databases (CSV file, see template file (to be uploaded))  
-- Image measurement  
-	Distance  
-	ROI area  
-- Batch processing  
-  Peak area extraction  
-  ROI extraction (same pixel locations in multiple images)  
+- Sessions based (save a session and come back to it later)  
+  	Crash recovery  
 
 More info to come!  
 ## Supported Python version
@@ -80,7 +83,7 @@ Windows
 Linux  
 
 ## How to run  
-Common IMS Converter and Common IMS Viewer are both compiled into an executable using C for easy of use. Files coming soon!  
+Common IMS Converter and Common IMS Viewer are both compiled into executable written in C for easy of use. Files coming soon!  
 
 ## How to install  
 ### Automated installation    
