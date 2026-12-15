@@ -17,7 +17,6 @@ Features:
 - Continuous conversion  
   	Converts data to HDF5 format without peak picking  
 
-
 More info to come!  
 
 ### How to read HDF5 data 
@@ -87,14 +86,14 @@ Common IMS Converter and Common IMS Viewer are both compiled into executable wri
 
 ## How to install  
 ### Automated installation    
-The automated installer uses Windows Powershell to creates a isolated python environment in the same folder as the .bat file and downloads the required python tools to run the converter or viewing software after confirmation by the user.  
+The automated installer uses Windows PowerShell to creates a isolated python environment in the same folder as the .bat file and downloads the required python tools to run the converter or viewing software after confirmation by the user.  
 
 Just double click on *run_v3_converter.bat* (Common IMS Converter) or *run_viewer.bat* (Common IMS Viewer).   
 
 **NOTE: Requires Windows Smart App Controller to be disabled in order to work.**  
 
 ### Manual installation  
-Create a local python enviroment by opening a terminal window in the parent folder for the converter or viewing software (depending on which you want to install) and run these commands:     
+Create a local python environment by opening a terminal window in the parent folder for the converter or viewing software (depending on which you want to install) and run these commands:     
 
 **Windows (PowerShell)**:  
 ```
@@ -120,4 +119,4 @@ python -m pip install -r requirements.txt
 ```
 
 ## AI DISCLAIMER
-These softwares were created with assistants from chatGPT. 
+These software were created with assistants from chatGPT. 
