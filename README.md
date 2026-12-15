@@ -59,7 +59,7 @@ Features:
 	Image analysis overlay (PCA, K-means, UMAP, NMF)  
 - Region of interest (ROI) selection  
 	Extract peak areas  
-	ROI comparison  
+	ROI 1 - ROI 2 comparison  
 - Peak identification  
 	Online databases (LIPID MAPS, Pubchem)  
 	Offline databases (LIPID MAPS)  
