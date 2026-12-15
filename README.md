@@ -13,7 +13,7 @@ Features:
   	Per range control (peak detection range, Gaussian smoothing settings, peak limit, peak filtering criteria)  
 - Peak picking result preview  
   	Peak filtering  
-		Manual peak deletion
+	Manual peak deletion
 - Continuous conversion  
   	Converts data to HDF5 format without peak picking  
 
