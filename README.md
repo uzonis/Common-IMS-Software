@@ -52,41 +52,41 @@ ypixels = double(h5readatt(h5file, '/', 'ypixels'));
 Viewing and image analysis software for IMS data stored in the common HDF5 format.  
 
 Features:  
-- Image Analysis
-	PCA, K-means, UMAP, NMF
+- Image Analysis  
+	PCA, K-means, UMAP, NMF  
 - Ion image viewing  
 	Coloured overlays  
 	Image analysis overlay (PCA, K-means, UMAP, NMF)  
 - Region of interest (ROI) selection  
-	Extract peak areas
-	ROI comparison
-- Peak identification
+	Extract peak areas  
+	ROI comparison  
+- Peak identification  
 	Online databases (LIPID MAPS, Pubchem)  
 	Offline databases (LIPID MAPS)  
 	Custom databases (CSV file, see template file (to be uploaded))  
-- Image measurement
-	Distance
-	ROI area
-- Batch processing
+- Image measurement  
+	Distance  
+	ROI area  
+- Batch processing  
   Peak area extraction  
   ROI extraction (same pixel locations in multiple images)  
 
 More info to come!  
 ## Supported Python version
-3.14
+3.14  
 
-## install 
-### Automated    
+## How to install  
+### Automated installation    
 The automated installer uses Windows Powershell to creates a isolated python environment in the same folder as the .bat file and downloads the required python tools to run the converter after confirmation by the user.  
 
 Just double click on *run_v3_converter.bat* (Common IMS Converter) or *run_viewer.bat* (Common IMS Viewer).   
 
-**NOTE: Requires Windows Smart App Controller to be disabled in order to work.**
+**NOTE: Requires Windows Smart App Controller to be disabled in order to work.**  
 
-### Manual  
+### Manual installation  
 Create a local python enviroment by opening a terminal window in the parent folder for the converter or viewing software (depending on which you want to install) and run these commands:     
 
-Windows (Powershell):  
+**Windows (PowerShell)**:  
 ```
 # Create a virtual environment
 python -m venv .venv
@@ -97,7 +97,7 @@ python -m venv .venv
 # Install dependencies
 python -m pip install -r requirements.txt
 ```
-Linux (Bash):  
+**Linux (Bash)**:  
 ```
 # Create a virtual environment
 python3 -m venv .venv
