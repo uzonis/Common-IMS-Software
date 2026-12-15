@@ -75,8 +75,12 @@ More info to come!
 ## Supported Python version
 3.14  
 
+## Supported Operatin Systems:
+Windows  
+Linux  
+
 ## How to run  
-Coming soon  
+Common IMS Converter and Common IMS Viewer are both compiled into an executable using C for easy of use. Files coming soon!  
 
 ## How to install  
 ### Automated installation    
