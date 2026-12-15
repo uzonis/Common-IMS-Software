@@ -57,7 +57,7 @@ Features:
 - Ion image viewing  
 	Coloured overlays  
 	Image analysis overlay (PCA, K-means, UMAP, NMF)  
-- Region of interest (ROI) selection  
+- Region of interest (ROI)   
 	Extract peak areas  
 	ROI 1 - ROI 2 comparison  
 - Peak identification  
