@@ -72,7 +72,7 @@ Features:
   ROI extraction (same pixel locations in multiple images)  
 
 More info to come!  
-### Supported Python version
+## Supported Python version
 3.14
 
 ## install 
