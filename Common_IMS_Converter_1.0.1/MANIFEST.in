@@ -1,0 +1,12 @@
+include *.md *.txt *.bat *.sh run_converter.py tests_*.py
+include *.lock environment-packages.json .python-version
+recursive-include tests *.py
+recursive-include scripts *.py *.ps1 *.sh
+recursive-include native *.c *.h LICENSE README
+global-exclude *.py[cod]
+prune logs
+prune .venv
+prune .python
+prune .tools
+prune .cache
+prune .environment-setup.lock

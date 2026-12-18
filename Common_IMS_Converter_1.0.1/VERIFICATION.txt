@@ -1,0 +1,71 @@
+Imaging MS Converter 1.0.1-midpoint revision 3
+Verification date: 2026-12-17
+Platform: Windows x86-64, Python 3.14.10
+
+The metadata checks cover native V3 input and re-export of an older
+HDF5 file with legacy beam type metadata. The re-export applies an FoV
+override to a rectangular image, calculates each pixel size from the final
+FoV and pixel count, and handles a missing FoV on one axis.
+
+All 32 focused Windows checks passed across the export run and the rerun
+of the two HDF5 re-export tests with their corrected test fixture.
+
+Imaging MS Converter 1.0.1-midpoint revision 2
+Verification date: 2026-12-17
+Platform: Windows x86-64, Python 3.14.10
+
+The split is based on the midpoint of the original shared bins. In the
+90–115 and 113–175 example, the final windows are 90–114 and 115–175.
+Checks cover centroid protection, three adjacent peaks, exact integrated
+counts, and CSV round trips.
+
+All 22 focused Windows regression tests passed.
+
+Imaging MS Converter 1.0.1-midpoint revision 1
+Verification date: 2026-12-17
+Platform: Windows x86-64, Python 3.14.10
+
+This release was built from the checksum-verified 1.0.1 archive. The
+peak-table implementation is the midpoint split from 1.0.2. The
+conversion pipeline and native libraries match the original 1.0.1 archive.
+
+The midpoint regression covers overlapping peaks in the same or separate
+mass ranges, exact per-bin assignment, CSV save and reload, and detections
+that share a centroid bin. The offline dependency lockfile check passed.
+
+All 19 focused Windows tests passed, including grid and ROI consensus,
+continuous and centroid export of tiled V3 data, and the release contract.
+
+Imaging MS Converter 1.0.1
+Verification date: 2026-12-16
+Platform: Windows x86-64, Python 3.14.10
+
+The full Windows suite passed 332 tests. Tiled V3.1 regression tests
+verify profile and centroid intensities and TIC images in single-reader
+and multi-reader mode, using a fixture with raster-ordered metadata
+and tile-ordered binary spectra.
+
+On a real 384 x 640 V3.1 acquisition with 3 x 5 tiles, the old reader
+matched 80 of 480 sampled per-pixel totals from acquisition metadata.
+The corrected reader matched all 480. An eight-worker multi-reader
+HDF5 export cropped to m/z 283.25 through 283.28 matched the acquisition
+mass store at all 245,760 pixel coordinates for each of the seven
+exported mass bins and the cropped TIC. The export passed the
+Common IMS HDF5 1.5.0 schema check.
+
+Linux runtime verification is pending.
+
+Imaging MS Converter 1.0.0
+Verification date: 2026-12-16
+Platform: Windows x86-64, Python 3.14.10
+
+The full Windows suite passed 328 tests. After the final review accumulator
+change, 32 affected tests passed, including an added case with unequal ROI
+counts across images. Checks cover V3 and generic spatial consensus,
+SUMSPECTRA review means, CSV and XLSX coordinate diagnostics, Common IMS HDF5
+metadata, compact BIF6, and the alignment and peak-review workflows.
+
+A fresh Windows environment installed offline from the existing dependency
+cache. Run_V3_Converter.bat reported 1.0.0 and loaded the bundled C library.
+The package includes the Linux shared library. Linux runtime verification
+is pending.

@@ -1,0 +1,122 @@
+usage: python -m converter convert [-h] -o OUTPUT [--layers LAYERS]
+                                      [--mass-min MASS_MIN]
+                                      [--mass-max MASS_MAX]
+                                      [--peak-picking | --no-peak-picking]
+                                      [--continuous | --no-continuous]
+                                      [--precision {float64,float32,float16}]
+                                      [--centroid-storage {combined,individual_ranges}]
+                                      [--continuous-storage {combined,individual_ranges}]
+                                      [--v3-reader-mode {single,multi}]
+                                      [--image-chunk-size IMAGE_CHUNK_SIZE]
+                                      [--compression {gzip,lzf,zstd,bitshuffle_zstd,blosc2_zstd}]
+                                      [--compression-level COMPRESSION_LEVEL]
+                                      [--compress | --no-compress]
+                                      [--workers WORKERS]
+                                      [--master-source {per_file,per_file_spatial_consensus_grid,per_file_spatial_consensus_roi,spatial_consensus_grid,spatial_consensus_roi,all_sumspectra,imported_table}]
+                                      [--imported-peak-table IMPORTED_PEAK_TABLE]
+                                      [--imported-half-width-bins IMPORTED_HALF_WIDTH_BINS]
+                                      [--export-peak-table | --no-export-peak-table]
+                                      [--peak-table-format {csv,xlsx}]
+                                      [--peak-range ARGS [ARGS ...]]
+                                      [--gwindow BINS] [--gsigma GSIGMA]
+                                      [--d2window BINS]
+                                      [--boundary-mode {d2_zone}]
+                                      [--detection-mode {d2_zones}]
+                                      [--minimum-snr MINIMUM_SNR]
+                                      [--decimal-filter-enabled | --no-decimal-filter-enabled]
+                                      [--decimal-lower-bound DECIMAL_LOWER_BOUND]
+                                      [--decimal-upper-bound DECIMAL_UPPER_BOUND]
+                                      [--consensus-tolerance-mz CONSENSUS_TOLERANCE_MZ]
+                                      [--consensus-min-region-support CONSENSUS_MIN_REGION_SUPPORT]
+                                      [--consensus-min-image-support CONSENSUS_MIN_IMAGE_SUPPORT]
+                                      [--sampled-grid-size-pixels SAMPLED_GRID_SIZE_PIXELS]
+                                      [--roi INPUT ROI_FILE]
+                                      [--roi-coordinate-base {0,1}]
+                                      [--reference INPUT]
+                                      [--peak-ranges-json FILE]
+                                      [--alignment FILE]
+                                      [--centroid-tolerance-mz CENTROID_TOLERANCE_MZ]
+                                      [--validate-outputs | --no-validate-outputs]
+                                      inputs [inputs ...]
+
+positional arguments:
+  inputs                Input files (V3 .meta, IONTOF .BIF6, .imzML, canonical
+                        .h5/.hdf5)
+
+options:
+  -h, --help            show this help message and exit
+  -o, --output OUTPUT   Output folder for HDF5 results
+  --layers LAYERS       Layer selection expression: all, '1-3', '1,3' (default
+                        from saved settings)
+  --mass-min MASS_MIN   Crop start m/z
+  --mass-max MASS_MAX   Crop end m/z
+  --peak-picking, --no-peak-picking
+                        Generate centroid (peak-picked) data
+  --continuous, --no-continuous
+                        Also save continuous/profile spectra as _continuous.h5
+  --precision {float64,float32,float16}
+                        m/z precision for unaligned exports (default float32).
+                        Aligned exports use float32
+  --centroid-storage {combined,individual_ranges}
+                        Centroid HDF5 storage layout
+  --continuous-storage {combined,individual_ranges}
+                        Continuous/profile HDF5 storage layout
+  --v3-reader-mode {single,multi}
+                        V3 readers for regional processing and final
+                        conversion (default: single)
+  --image-chunk-size IMAGE_CHUNK_SIZE
+                        Pixels per written image chunk (default: 100)
+  --compression {gzip,lzf,zstd,bitshuffle_zstd,blosc2_zstd}
+                        HDF5 compression algorithm
+  --compression-level COMPRESSION_LEVEL
+                        HDF5 compression level (1-9)
+  --compress, --no-compress
+                        Apply HDF5 compression at all
+  --workers WORKERS     Converter-wide logical CPU limit and export worker
+                        limit (0 = automatic)
+  --master-source {per_file,per_file_spatial_consensus_grid,per_file_spatial_consensus_roi,spatial_consensus_grid,spatial_consensus_roi,all_sumspectra,imported_table}
+                        Master peak table source mode
+  --imported-peak-table IMPORTED_PEAK_TABLE
+                        Reusable master peak table (CSV/XLSX) for --master-
+                        source imported_table
+  --imported-half-width-bins IMPORTED_HALF_WIDTH_BINS
+                        Imported table half width (bins)
+  --export-peak-table, --no-export-peak-table
+                        Export reusable master peak table file
+  --peak-table-format {csv,xlsx}
+                        Peak table export format
+  --peak-range ARGS [ARGS ...]
+                        Peak-detection range as 'MASS_MIN MASS_MAX
+                        [NUM_PEAKS]' m/z (repeatable)
+  --gwindow BINS        Henderson Gaussian window (positive bins; even widths
+                        supported)
+  --gsigma GSIGMA       Gaussian smoothing sigma
+  --d2window BINS       D2 window (odd bins)
+  --boundary-mode {d2_zone}
+                        Henderson inflection boundaries and raw integration
+  --detection-mode {d2_zones}
+                        Peak detection mode
+  --minimum-snr MINIMUM_SNR
+                        Minimum SNR gate (enables the SNR filter when > 0)
+  --decimal-filter-enabled, --no-decimal-filter-enabled
+  --decimal-lower-bound DECIMAL_LOWER_BOUND
+  --decimal-upper-bound DECIMAL_UPPER_BOUND
+  --consensus-tolerance-mz CONSENSUS_TOLERANCE_MZ
+  --consensus-min-region-support CONSENSUS_MIN_REGION_SUPPORT
+  --consensus-min-image-support CONSENSUS_MIN_IMAGE_SUPPORT
+  --sampled-grid-size-pixels SAMPLED_GRID_SIZE_PIXELS
+  --roi INPUT ROI_FILE  ROI coordinate file for one input (repeatable; for
+                        *-roi master modes)
+  --roi-coordinate-base {0,1}
+                        ROI coordinate base (0 or 1)
+  --reference INPUT     Reference input path or unique filename (default:
+                        first input, or recipe reference)
+  --peak-ranges-json FILE
+                        JSON list of per-range Henderson and consensus
+                        settings
+  --alignment FILE      Alignment recipe JSON (as saved by the GUI)
+  --centroid-tolerance-mz CENTROID_TOLERANCE_MZ
+                        Centroid axis matching tolerance (m/z)
+  --validate-outputs, --no-validate-outputs
+                        Validate every written HDF5 against the canonical
+                        schema

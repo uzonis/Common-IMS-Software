@@ -1,0 +1,11 @@
+CHANGELOG.md
+COUNT_STORAGE.md
+HANDOVER.md
+README.md
+UINT32_EXPORT_AUDIT.md
+VERIFICATION.txt
+tests_staging_canonical_e2e.py
+tests/test_alignment_count_export.py
+tests/test_requested_layout.py
+converter/conversion.py
+converter/gui/alignment_window.py

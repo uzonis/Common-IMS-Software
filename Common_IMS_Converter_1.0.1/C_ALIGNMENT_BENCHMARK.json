@@ -1,0 +1,39 @@
+{
+  "pixels": 16,
+  "output_bins": 362414,
+  "contributions": 7,
+  "saved_reference_hash_matches": true,
+  "all_values_equal_to_numpy": true,
+  "maximum_absolute_difference": 0.0,
+  "results": {
+    "numpy": {
+      "median_seconds": 0.3575853000002098,
+      "samples": [
+        0.3575853000002098,
+        0.3649652000003698,
+        0.35701870000048075,
+        0.35554059999958554,
+        0.3745290999995632
+      ]
+    },
+    "native": {
+      "median_seconds": 0.03935740000088117,
+      "samples": [
+        0.04493439999896509,
+        0.03935740000088117,
+        0.040868500000215136,
+        0.03911059999882127,
+        0.03769309999916004
+      ]
+    }
+  },
+  "kernel_speedup": 9.085592544024855,
+  "backend": {
+    "backend": "C kernel",
+    "available": true,
+    "version": "ims_alignment 0.7.6 ABI1",
+    "library_path": "converter/ims_native.dll",
+    "requested": "auto"
+  },
+  "full_conversion_benchmarked": false
+}

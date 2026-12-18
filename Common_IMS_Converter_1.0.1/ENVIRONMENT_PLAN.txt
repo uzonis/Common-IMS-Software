@@ -1,0 +1,36 @@
+Python: CPython 3.14.10 (standard build, includes Tkinter)
+Setup tool: uv 0.13.7
+Packages to install (including transitive dependencies and pytest):
+  colorama==0.4.6 [Windows only]
+  contourpy==1.4.0
+  cycler==0.12.1
+  et-xmlfile==2.0.0
+  fonttools==4.67.0
+  h5py==3.16.0
+  hdf5plugin==7.1.0
+  iniconfig==2.3.1
+  kiwisolver==1.5.1
+  matplotlib==3.11.2
+  numpy==2.5.4
+  openpyxl==3.1.5
+  packaging==26.3
+  pandas==3.1.0
+  pillow==13.0.0
+  pip==26.3
+  pluggy==1.7.0
+  pygments==2.21.0
+  pyimzml==1.5.5
+  pyparsing==3.3.3
+  pytest==9.2.0
+  python-dateutil==3.0.0
+  scipy==1.18.1
+  setuptools==84.2.1
+  six==1.17.0
+  tzdata==2026.5
+  wheel==0.48.0
+  wheezy-template==3.2.5
+
+Sources: GitHub astral-sh/uv and python-build-standalone; PyPI packages.
+Downloads are hash checked. Cached downloads may be reused.
+Python, .venv, setup tools and download cache stay inside this folder.
+No administrator rights, system Python changes or PATH changes are needed.

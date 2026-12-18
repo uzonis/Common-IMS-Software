@@ -1,0 +1,26 @@
+{
+  "recipe_files": 38,
+  "lock_mass_passes": 4,
+  "pixels": 16,
+  "output_bins": 362414,
+  "sample": "16 physical pixels spread across first acquisition",
+  "results": {
+    "0.7.3": {
+      "build_seconds": 0.22181979999913892,
+      "apply_seconds": 1.375842499999635,
+      "contributions_per_bin": 32,
+      "operator_bytes": 139529390
+    },
+    "0.7.5": {
+      "build_seconds": 0.6120545999983733,
+      "apply_seconds": 0.3367696999994223,
+      "contributions_per_bin": 7,
+      "operator_bytes": 40952782
+    }
+  },
+  "kernel_speedup": 4.085410593654937,
+  "max_absolute_difference": 0.000244140625,
+  "comparison_rtol": 2e-06,
+  "comparison_atol": 1e-05,
+  "full_conversion_benchmarked": false
+}

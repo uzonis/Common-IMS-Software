@@ -1,0 +1,146 @@
+{
+  "python": "3.14.10",
+  "uv": "0.13.7",
+  "packages": [
+    {
+      "name": "colorama",
+      "version": "0.4.6",
+      "marker": "sys_platform == 'win32'"
+    },
+    {
+      "name": "contourpy",
+      "version": "1.4.0",
+      "marker": ""
+    },
+    {
+      "name": "cycler",
+      "version": "0.12.1",
+      "marker": ""
+    },
+    {
+      "name": "et-xmlfile",
+      "version": "2.0.0",
+      "marker": ""
+    },
+    {
+      "name": "fonttools",
+      "version": "4.67.0",
+      "marker": ""
+    },
+    {
+      "name": "h5py",
+      "version": "3.16.0",
+      "marker": ""
+    },
+    {
+      "name": "hdf5plugin",
+      "version": "7.1.0",
+      "marker": ""
+    },
+    {
+      "name": "iniconfig",
+      "version": "2.3.1",
+      "marker": ""
+    },
+    {
+      "name": "kiwisolver",
+      "version": "1.5.1",
+      "marker": ""
+    },
+    {
+      "name": "matplotlib",
+      "version": "3.11.2",
+      "marker": ""
+    },
+    {
+      "name": "numpy",
+      "version": "2.5.4",
+      "marker": ""
+    },
+    {
+      "name": "openpyxl",
+      "version": "3.1.5",
+      "marker": ""
+    },
+    {
+      "name": "packaging",
+      "version": "26.3",
+      "marker": ""
+    },
+    {
+      "name": "pandas",
+      "version": "3.1.0",
+      "marker": ""
+    },
+    {
+      "name": "pillow",
+      "version": "13.0.0",
+      "marker": ""
+    },
+    {
+      "name": "pip",
+      "version": "26.3",
+      "marker": ""
+    },
+    {
+      "name": "pluggy",
+      "version": "1.7.0",
+      "marker": ""
+    },
+    {
+      "name": "pygments",
+      "version": "2.21.0",
+      "marker": ""
+    },
+    {
+      "name": "pyimzml",
+      "version": "1.5.5",
+      "marker": ""
+    },
+    {
+      "name": "pyparsing",
+      "version": "3.3.3",
+      "marker": ""
+    },
+    {
+      "name": "pytest",
+      "version": "9.2.0",
+      "marker": ""
+    },
+    {
+      "name": "python-dateutil",
+      "version": "3.0.0",
+      "marker": ""
+    },
+    {
+      "name": "scipy",
+      "version": "1.18.1",
+      "marker": ""
+    },
+    {
+      "name": "setuptools",
+      "version": "84.2.1",
+      "marker": ""
+    },
+    {
+      "name": "six",
+      "version": "1.17.0",
+      "marker": ""
+    },
+    {
+      "name": "tzdata",
+      "version": "2026.5",
+      "marker": ""
+    },
+    {
+      "name": "wheel",
+      "version": "0.48.0",
+      "marker": ""
+    },
+    {
+      "name": "wheezy-template",
+      "version": "3.2.5",
+      "marker": ""
+    }
+  ]
+}
