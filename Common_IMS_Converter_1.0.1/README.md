@@ -60,14 +60,6 @@ refined apex positions to estimate fractional-bin shifts. Existing recipes
 replay their saved corrections. Refit the locks to use the restored method.
 See [Mass alignment](MASS_ALIGNMENT.md).
 
-# v0.7.8 — unsigned count export correction
-
-Alignment SUMSPECTRA CSV now writes checked, nearest-rounded integer counts.
-CSV has no binary dtype; HDF5 count datasets physically use uint32. The audit
-also corrected continuous/centroid/vendor-TIC storage in the historical staging
-writer. Floating-point calculations, m/z and mixed peak-information tables are
-retained. See [UINT32_EXPORT_AUDIT.md](UINT32_EXPORT_AUDIT.md).
-
 # Converter overview
 
 Convert V3, IONTOF BIF6, canonical HDF5 and imzML imaging data to compressed HDF5.
