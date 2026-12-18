@@ -1,0 +1,236 @@
+{
+  "python": "3.14.10",
+  "uv": "0.13.7",
+  "packages": [
+    {
+      "name": "autopep8",
+      "version": "2.3.2",
+      "marker": ""
+    },
+    {
+      "name": "blinker",
+      "version": "1.9.0",
+      "marker": ""
+    },
+    {
+      "name": "cloudpickle",
+      "version": "3.1.2",
+      "marker": ""
+    },
+    {
+      "name": "colorama",
+      "version": "0.4.6",
+      "marker": "sys_platform == \"win32\""
+    },
+    {
+      "name": "contourpy",
+      "version": "1.4.0",
+      "marker": ""
+    },
+    {
+      "name": "cycler",
+      "version": "0.12.1",
+      "marker": ""
+    },
+    {
+      "name": "cython",
+      "version": "3.3.1",
+      "marker": "sys_platform == \"darwin\""
+    },
+    {
+      "name": "fonttools",
+      "version": "4.68.0",
+      "marker": ""
+    },
+    {
+      "name": "h5py",
+      "version": "3.16.0",
+      "marker": ""
+    },
+    {
+      "name": "hdf5plugin",
+      "version": "7.1.0",
+      "marker": ""
+    },
+    {
+      "name": "iniconfig",
+      "version": "2.3.1",
+      "marker": ""
+    },
+    {
+      "name": "joblib",
+      "version": "1.6.0",
+      "marker": ""
+    },
+    {
+      "name": "kiwisolver",
+      "version": "1.5.1",
+      "marker": ""
+    },
+    {
+      "name": "llvmlite",
+      "version": "0.50.0",
+      "marker": ""
+    },
+    {
+      "name": "mako",
+      "version": "1.4.3",
+      "marker": ""
+    },
+    {
+      "name": "markupsafe",
+      "version": "3.0.4",
+      "marker": ""
+    },
+    {
+      "name": "matplotlib",
+      "version": "3.11.2",
+      "marker": ""
+    },
+    {
+      "name": "narwhals",
+      "version": "2.28.0",
+      "marker": ""
+    },
+    {
+      "name": "numba",
+      "version": "0.68.1",
+      "marker": ""
+    },
+    {
+      "name": "numpy",
+      "version": "2.5.4",
+      "marker": ""
+    },
+    {
+      "name": "packaging",
+      "version": "26.3",
+      "marker": ""
+    },
+    {
+      "name": "pillow",
+      "version": "12.3.0",
+      "marker": ""
+    },
+    {
+      "name": "pip",
+      "version": "26.3",
+      "marker": ""
+    },
+    {
+      "name": "platformdirs",
+      "version": "4.14.5",
+      "marker": ""
+    },
+    {
+      "name": "pluggy",
+      "version": "1.7.0",
+      "marker": ""
+    },
+    {
+      "name": "pycodestyle",
+      "version": "2.15.0",
+      "marker": ""
+    },
+    {
+      "name": "pygments",
+      "version": "2.21.0",
+      "marker": ""
+    },
+    {
+      "name": "pygubu",
+      "version": "0.42.1",
+      "marker": ""
+    },
+    {
+      "name": "pygubu-designer",
+      "version": "0.46.2",
+      "marker": ""
+    },
+    {
+      "name": "pyimzml",
+      "version": "1.5.5",
+      "marker": ""
+    },
+    {
+      "name": "pynndescent",
+      "version": "0.7.0",
+      "marker": ""
+    },
+    {
+      "name": "pyobjc-core",
+      "version": "13.0",
+      "marker": "sys_platform == \"darwin\""
+    },
+    {
+      "name": "pyobjc-framework-cocoa",
+      "version": "13.0",
+      "marker": "sys_platform == \"darwin\""
+    },
+    {
+      "name": "pyparsing",
+      "version": "3.3.3",
+      "marker": ""
+    },
+    {
+      "name": "pytest",
+      "version": "9.2.0",
+      "marker": ""
+    },
+    {
+      "name": "python-dateutil",
+      "version": "4.0.0",
+      "marker": ""
+    },
+    {
+      "name": "scikit-learn",
+      "version": "1.9.1",
+      "marker": ""
+    },
+    {
+      "name": "scipy",
+      "version": "1.18.1",
+      "marker": ""
+    },
+    {
+      "name": "screeninfo",
+      "version": "0.8.1",
+      "marker": ""
+    },
+    {
+      "name": "setuptools",
+      "version": "84.2.1",
+      "marker": ""
+    },
+    {
+      "name": "threadpoolctl",
+      "version": "3.8.0",
+      "marker": ""
+    },
+    {
+      "name": "tqdm",
+      "version": "4.70.1",
+      "marker": ""
+    },
+    {
+      "name": "tzdata",
+      "version": "2026.6",
+      "marker": ""
+    },
+    {
+      "name": "umap-learn",
+      "version": "0.5.12",
+      "marker": ""
+    },
+    {
+      "name": "wheel",
+      "version": "0.48.0",
+      "marker": ""
+    },
+    {
+      "name": "wheezy-template",
+      "version": "3.2.5",
+      "marker": ""
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+numpy>=1.26,<3
+h5py>=3.10,<4
+matplotlib>=3.8,<4
+Pillow>=10,<13
+pyimzML>=1.5.1,<2
+
+# Register converter plugin compression filters.
+hdf5plugin>=5.2,<8
+
+# Editable UI runtime and visual designer
+pygubu>=0.39,<1
+pygubu-designer>=0.44,<1
