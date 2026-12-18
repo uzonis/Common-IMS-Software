@@ -1,0 +1,250 @@
+<?xml version='1.0' encoding='utf-8'?>
+<interface version="1.4">
+  <object class="ttk.Frame" id="processing_form">
+    <layout manager="pack">
+      <property name="fill">x</property>
+    </layout>
+    <child>
+      <object class="ttk.Label" id="processing_title">
+        <property name="text">Pixel-wise data analysis</property>
+        <layout manager="pack">
+          <property name="fill">x</property>
+          <property name="pady">3</property>
+        </layout>
+      </object>
+    </child>
+    <child>
+      <object class="ttk.Labelframe" id="input_group">
+        <property name="text">Input</property>
+        <property name="padding">5</property>
+        <layout manager="pack">
+          <property name="fill">x</property>
+          <property name="pady">3</property>
+        </layout>
+        <child>
+          <object class="ttk.Label" id="region_title">
+            <property name="text">Region:</property>
+            <layout manager="pack">
+              <property name="fill">x</property>
+              <property name="pady">3</property>
+            </layout>
+          </object>
+        </child>
+        <child>
+          <object class="ttk.Combobox" id="region_combo">
+            <property name="state">readonly</property>
+            <layout manager="pack">
+              <property name="fill">x</property>
+              <property name="pady">3</property>
+            </layout>
+          </object>
+        </child>
+        <child>
+          <object class="ttk.Frame" id="mass_fields">
+            <layout manager="pack">
+              <property name="fill">x</property>
+              <property name="pady">3</property>
+            </layout>
+            <containerlayout manager="grid">
+              <property type="col" id="0" name="weight">1</property>
+              <property type="col" id="0" name="uniform">mass</property>
+              <property type="col" id="1" name="weight">1</property>
+              <property type="col" id="1" name="uniform">mass</property>
+            </containerlayout>
+            <child>
+              <object class="ttk.Label" id="mass_min_label">
+                <property name="text">m/z minimum</property>
+                <layout manager="grid">
+                  <property name="row">0</property>
+                  <property name="column">0</property>
+                  <property name="sticky">w</property>
+                  <property name="padx">3</property>
+                </layout>
+              </object>
+            </child>
+            <child>
+              <object class="ttk.Entry" id="mass_min">
+                <property name="width">1</property>
+                <layout manager="grid">
+                  <property name="row">1</property>
+                  <property name="column">0</property>
+                  <property name="sticky">ew</property>
+                  <property name="padx">3</property>
+                </layout>
+              </object>
+            </child>
+            <child>
+              <object class="ttk.Label" id="mass_max_label">
+                <property name="text">m/z maximum</property>
+                <layout manager="grid">
+                  <property name="row">0</property>
+                  <property name="column">1</property>
+                  <property name="sticky">w</property>
+                  <property name="padx">3</property>
+                </layout>
+              </object>
+            </child>
+            <child>
+              <object class="ttk.Entry" id="mass_max">
+                <property name="width">1</property>
+                <layout manager="grid">
+                  <property name="row">1</property>
+                  <property name="column">1</property>
+                  <property name="sticky">ew</property>
+                  <property name="padx">3</property>
+                </layout>
+              </object>
+            </child>
+          </object>
+        </child>
+        <child>
+          <object class="ttk.Label" id="mass_help">
+            <property name="text">Leave either limit blank to use the full range.</property>
+            <property name="wraplength">275</property>
+            <layout manager="pack">
+              <property name="fill">x</property>
+              <property name="pady">3</property>
+            </layout>
+          </object>
+        </child>
+      </object>
+    </child>
+    <child>
+      <object class="ttk.Labelframe" id="normalization_group">
+        <property name="text">Intensity normalization (before preprocessing)</property>
+        <property name="padding">5</property>
+        <layout manager="pack">
+          <property name="fill">x</property>
+          <property name="pady">3</property>
+        </layout>
+        <child>
+          <object class="ttk.Combobox" id="normalization_combo">
+            <property name="state">readonly</property>
+            <layout manager="pack">
+              <property name="fill">x</property>
+              <property name="pady">3</property>
+            </layout>
+          </object>
+        </child>
+        <child>
+          <object class="ttk.Label" id="normalization_help">
+            <property name="text">Per pixel over the selected m/z range: TIC = unit sum; L2 = unit length. Zero spectra stay zero.</property>
+            <property name="wraplength">275</property>
+            <layout manager="pack">
+              <property name="fill">x</property>
+              <property name="pady">3</property>
+            </layout>
+          </object>
+        </child>
+      </object>
+    </child>
+    <child>
+      <object class="ttk.Labelframe" id="preprocessing_group">
+        <property name="text">Preprocessing</property>
+        <property name="padding">5</property>
+        <layout manager="pack">
+          <property name="fill">x</property>
+          <property name="pady">3</property>
+        </layout>
+        <child>
+          <object class="ttk.Combobox" id="preprocess_combo">
+            <property name="state">readonly</property>
+            <layout manager="pack">
+              <property name="fill">x</property>
+              <property name="pady">3</property>
+            </layout>
+          </object>
+        </child>
+        <child>
+          <object class="ttk.Label" id="preprocessing_help">
+            <property name="text">Applied after intensity normalization. Centre/scale each mass across pixels.</property>
+            <property name="wraplength">275</property>
+            <layout manager="pack">
+              <property name="fill">x</property>
+              <property name="pady">3</property>
+            </layout>
+          </object>
+        </child>
+      </object>
+    </child>
+    <child>
+      <object class="ttk.Labelframe" id="method_group">
+        <property name="text">Analysis method</property>
+        <property name="padding">5</property>
+        <layout manager="pack">
+          <property name="fill">x</property>
+          <property name="pady">3</property>
+        </layout>
+        <child>
+          <object class="ttk.Combobox" id="method_combo">
+            <property name="state">readonly</property>
+            <layout manager="pack">
+              <property name="fill">x</property>
+              <property name="pady">3</property>
+            </layout>
+          </object>
+        </child>
+        <child>
+          <object class="ttk.Frame" id="parameters_host">
+            <layout manager="pack">
+              <property name="fill">x</property>
+              <property name="pady">3</property>
+            </layout>
+          </object>
+        </child>
+      </object>
+    </child>
+    <child>
+      <object class="ttk.Frame" id="analysis_actions">
+        <layout manager="pack">
+          <property name="fill">x</property>
+          <property name="pady">3</property>
+        </layout>
+        <containerlayout manager="grid">
+          <property type="col" id="0" name="weight">1</property>
+          <property type="col" id="1" name="weight">1</property>
+        </containerlayout>
+        <child>
+          <object class="ttk.Button" id="run_analysis_button">
+            <property name="text">Run analysis</property>
+            <layout manager="grid">
+              <property name="row">0</property>
+              <property name="column">0</property>
+              <property name="sticky">ew</property>
+              <property name="padx">2</property>
+            </layout>
+          </object>
+        </child>
+        <child>
+          <object class="ttk.Button" id="stop_analysis_button">
+            <property name="text">Stop analysis</property>
+            <layout manager="grid">
+              <property name="row">0</property>
+              <property name="column">1</property>
+              <property name="sticky">ew</property>
+              <property name="padx">2</property>
+            </layout>
+          </object>
+        </child>
+      </object>
+    </child>
+    <child>
+      <object class="ttk.Progressbar" id="analysis_progress">
+        <property name="mode">indeterminate</property>
+        <layout manager="pack">
+          <property name="fill">x</property>
+          <property name="pady">3</property>
+        </layout>
+      </object>
+    </child>
+    <child>
+      <object class="ttk.Label" id="analysis_status">
+        <property name="wraplength">275</property>
+        <layout manager="pack">
+          <property name="fill">x</property>
+          <property name="pady">3</property>
+        </layout>
+      </object>
+    </child>
+  </object>
+</interface>
