@@ -1,0 +1,4 @@
+numpy
+h5py
+torch
+faiss-cpu==1.16.1
