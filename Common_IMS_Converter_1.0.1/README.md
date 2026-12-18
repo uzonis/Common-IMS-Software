@@ -90,7 +90,7 @@ quality checks and recipe replay are retained. See [MASS_ALIGNMENT.md](MASS_ALIG
 
 ## Start and test
 
-Extract the release into its own folder. On Windows run Run_V3_Converter.bat;
+Extract the release into its own folder. On Windows run Run_Converter.bat;
 on Linux run Run_Converter.sh. First launch offers a complete folder-local
 Python 3.14.10 environment and lists Python/dependency downloads before consent.
 The launchers, dependency pins and pytest support are retained.
