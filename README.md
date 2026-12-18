@@ -20,7 +20,7 @@ Features:
 More info to come!  
 
 ### How to read HDF5 data 
-**Version 1.4**  
+**Version 1.3.2**  
 Python  
 ``` 
 import h5py  
