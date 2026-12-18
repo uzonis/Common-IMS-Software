@@ -1,0 +1,7 @@
+{
+  "acquisition": "230302033_DOPE Control NEG 2.meta",
+  "source": "NativeExperiment sumspectra",
+  "first_bin_zero_based": 67700,
+  "stop_bin_exclusive": 71796,
+  "description": "Contiguous total-spectrum crop around its strongest bin in m/z 100 to 1000; no pixel matrix included."
+}

@@ -1,0 +1,12 @@
+{
+  "peakdetect_repository": "https://github.com/AlexHenderson/sims-peak-detection-matlab",
+  "peakdetect_commit": "68b42fd8b678cd86ced3a49e58f8bc0e1256d3ce",
+  "utilities_repository": "https://github.com/AlexHenderson/ChiToolbox",
+  "utilities_commit": "96b43b7c81618ec55123aa769f1c9379b07266ec",
+  "sha256": {
+    "peakdetect.m": "0c49f8c57cfbf69c53a3542f65e0579c2e645af7649341ad1244a43306bff129",
+    "+horchler/sgolayfilt.m": "7e00c67c8e277f1906bed1b64378cb3e22d4db9e1655d943eb1a860382b52076",
+    "+utilities/centroid.m": "227d1e675e1d2c64bad8b5b8895fb66f3164b5e84133a3679bd9ecb1452364b6",
+    "+utilities/secondderiv.m": "2a164a7794f1ba9309fd1b3f74fa17ef3da5bdd0cbe75923ecb8711c44e32812"
+  }
+}
