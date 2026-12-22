@@ -1,6 +1,6 @@
 # Common Imaging Mass Spectrometry softwares
 
-## **Common IMS Converter**
+## **Common IMS Converter**  
 
 Converts Ionoptika V3, IONTOF BIF6, imzML, and HDF5 (Common file structure) imaging mass spectrometry data into a common HDF5 file format. 
 
@@ -68,7 +68,7 @@ Features:
 	ROI 1 - ROI 2 comparison  
 - Peak identification  
 	Online databases (LIPID MAPS, Pubchem)  
-	Offline databases (LIPID MAPS)  
+	Offline databases (LIPID MAPS and more)  
 	Custom databases (CSV file, see template file (to be uploaded))  
 - Sessions based (save a session and come back to it later)  
   	Crash recovery  
