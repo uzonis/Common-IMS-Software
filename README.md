@@ -74,6 +74,12 @@ Features:
   	Crash recovery  
 
 More info to come!  
+
+The E-means code demonstrates the usage of using the external interface (early development) for IMS analysis. 
+``` 
+Bessa, Swann, et al. "e-means: outperforming k-means (in one-tenth the epochs)." arXiv preprint arXiv:2611.09501 (2026).
+```    
+
 ## Supported Python version
 3.14  
 
